@@ -1,0 +1,6 @@
+{
+  "name": "Sentinel ATM & ML Lab",
+  "description": "Interactive ATM state-machine simulator with live Isolation Forest fraud detection, cash demand forecasting, Q-learning denomination optimization, queue simulation, and exportable Python modules.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
